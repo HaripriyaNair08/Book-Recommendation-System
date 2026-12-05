@@ -1,0 +1,7 @@
+model,parameter,val_macro_F1
+Logistic Regression,0.25,0.8397485038853626
+Logistic Regression,1.0,0.8582086328902623
+Logistic Regression,4.0,0.8636784169591636
+Multinomial Naive Bayes,0.1,0.7863798254225633
+Multinomial Naive Bayes,0.5,0.7317784795442754
+Multinomial Naive Bayes,1.0,0.6442999854477041

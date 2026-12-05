@@ -1,0 +1,367 @@
+Genre,Sub-Genre,Parent_Genre,Rows
+Juvenile Fiction,Art,Art,221
+Fiction,Photographers,Art,202
+Art,Art,Art,3
+Biography & Autobiography,Biography & Autobiography,Biography & Autobiography,5220
+Existential psychotherapy,Biography & Autobiography,Biography & Autobiography,2607
+Fiction,Biography & Autobiography,Biography & Autobiography,1764
+Travel,Biography & Autobiography,Biography & Autobiography,297
+Social Science,Biography & Autobiography,Biography & Autobiography,247
+Ho Chi Minh City (Vietnam),Biography & Autobiography,Biography & Autobiography,133
+Juvenile Nonfiction,Biography & Autobiography,Biography & Autobiography,77
+Literary Collections,Biography & Autobiography,Biography & Autobiography,53
+Religion,Biography & Autobiography,Biography & Autobiography,26
+JUVENILE NONFICTION,Biography & Autobiography,Biography & Autobiography,22
+History,Biography & Autobiography,Biography & Autobiography,17
+Computers,Biography & Autobiography,Biography & Autobiography,9
+Juvenile Fiction,Biography & Autobiography,Biography & Autobiography,7
+Self-Help,"Body, Mind & Spirit","Body, Mind & Spirit",131
+Fiction,"Body, Mind & Spirit","Body, Mind & Spirit",33
+"Body, Mind & Spirit","Body, Mind & Spirit","Body, Mind & Spirit",22
+Religion,"Body, Mind & Spirit","Body, Mind & Spirit",6
+Confucianism,"Body, Mind & Spirit","Body, Mind & Spirit",3
+"Body, Mind & Spirit",Meditation,"Body, Mind & Spirit",1
+Business & Economics,Business & Economics,Business & Economics,521
+Fiction,Business & Economics,Business & Economics,109
+Self-Help,Business & Economics,Business & Economics,15
+Comics & Graphic Novels,Comics & Graphic Novels,Comics & Graphic Novels,998
+Young Adult Fiction,Comics & Graphic Novels,Comics & Graphic Novels,427
+Fiction,Comics & Graphic Novels,Comics & Graphic Novels,230
+Psychology,Comics & Graphic Novels,Comics & Graphic Novels,104
+Juvenile Fiction,Comics & Graphic Novels,Comics & Graphic Novels,93
+History,Comics & Graphic Novels,Comics & Graphic Novels,13
+Law,Comics & Graphic Novels,Comics & Graphic Novels,13
+Juvenile Fiction,Death (Fictitious character : Gaiman),Comics & Graphic Novels,3
+Juvenile Nonfiction,Comics & Graphic Novels,Comics & Graphic Novels,1
+Fiction,Computers,Computers & Technology,5294
+Computers,Computers,Computers & Technology,159
+Cooking,Cooking,Cooking,49
+Religion,Cooking,Cooking,45
+Crafts & Hobbies,Crafts & Hobbies,Crafts & Hobbies,4
+Drama,Drama,Drama,1538
+Juvenile Fiction,English drama,Drama,1491
+Fiction,Drama,Drama,106
+Biography & Autobiography,Drama,Drama,10
+Drama,Erinyes (Greek mythology),Drama,10
+Family & Relationships,Drama,Drama,3
+Self-Help,Drama,Drama,2
+Humor,Education,Education,915
+Juvenile Nonfiction,Education,Education,360
+Fiction,Foreign Language Study,Education,17
+Psychology,Family & Relationships,Family & Relationships,85
+Child rearing,Family & Relationships,Family & Relationships,78
+Autobiographical fiction,Family,Family & Relationships,64
+Boston (Mass.),Friendship,Family & Relationships,33
+Family & Relationships,Family & Relationships,Family & Relationships,15
+Fiction,Families,Family & Relationships,11
+Fiction,Man-woman relationships,Family & Relationships,9
+Fiction,"Baggins, Frodo (Fictitious character)",Fantasy,1042
+Fiction,Fantasy fiction,Fantasy,1042
+Fiction,Fantasy,Fantasy,882
+Fiction,"Fantasy fiction, English",Fantasy,882
+Fiction,Elves,Fantasy,462
+Fiction,Discworld (Imaginary place),Fantasy,179
+Juvenile Fiction,Fantasy fiction,Fantasy,72
+Fiction,Fiction,Fiction,187829
+Science,Fiction,Fiction,8205
+Brothers,Fiction,Fiction,6585
+Fiction,Family life,Fiction,4176
+FICTION,Fiction,Fiction,3872
+Fiction,Americans,Fiction,3502
+Fiction,Airplane crash survival,Fiction,3107
+Biography & Autobiography,Fiction,Fiction,2816
+Fiction,Adultery,Fiction,2008
+Art,Fiction,Fiction,1554
+Games & Activities,Fiction,Fiction,1515
+Fiction,Aged women,Fiction,1200
+Fiction,American fiction,Fiction,1097
+Fiction,Brothers,Fiction,1050
+Fiction,FICTION,Fiction,949
+Fiction,English,Fiction,907
+Travel,Fiction,Fiction,728
+Fiction,Adventure stories,Fiction,701
+Fiction,African Americans,Fiction,580
+Botswana,Fiction,Fiction,554
+Political Science,Fiction,Fiction,547
+Reference,Fiction,Fiction,545
+Comics & Graphic Novels,Fiction,Fiction,525
+Religion,Fiction,Fiction,451
+Fiction,Arthurian romances,Fiction,383
+Fiction,African American men,Fiction,380
+Fiction,British,Fiction,326
+Africa,Classical fiction,Fiction,312
+Africa,Fiction,Fiction,312
+Fiction,English fiction,Fiction,268
+Fiction,Children of the rich,Fiction,250
+"Body, Mind & Spirit",Fiction,Fiction,207
+Diners (Restaurants),Fiction,Fiction,194
+Fiction,Accidents,Fiction,190
+Social Science,Fiction,Fiction,188
+Governesses,Fiction,Fiction,162
+History,Fiction,Fiction,157
+Foreign Language Study,Fiction,Fiction,147
+City and town life,City and town life,Fiction,146
+City and town life,Fiction,Fiction,146
+Bondage (Sexual behavior),Fiction,Fiction,137
+Anti-clericalism,Fiction,Fiction,136
+Fiction,Abused wives,Fiction,131
+Business & Economics,Fiction,Fiction,130
+Fiction,City and town life,Fiction,122
+Cape Cod (Mass.),Fiction,Fiction,119
+Competition (Psychology),Fiction,Fiction,114
+Fiction,Short stories,Fiction,112
+Fiction,"Aubrey, Jack (Fictitious character)",Fiction,103
+True Crime,Adventure stories,Fiction,101
+Self-Help,Fiction,Fiction,85
+Fiction,Apprentices,Fiction,75
+Performing Arts,Fiction,Fiction,72
+Fiction,Angels,Fiction,71
+Literary Collections,Fiction,Fiction,71
+Indic poetry (English),Fiction,Fiction,67
+True Crime,Fiction,Fiction,50
+Juvenile Nonfiction,Fiction,Fiction,49
+Literary Collections,Classical fiction,Fiction,49
+"National characteristics, American",Fiction,Fiction,38
+Poetry,Fiction,Fiction,37
+"Back Bay (Boston, Mass.)",Fiction,Fiction,31
+Education,Fiction,Fiction,30
+Fiction,Aboriginal Australians,Fiction,30
+Adventure stories,Fiction,Fiction,29
+Nature,Fiction,Fiction,29
+Law,Fiction,Fiction,27
+Americans,Fiction,Fiction,26
+Common interest ownership communities,English fiction,Fiction,26
+Czech fiction,Fiction,Fiction,26
+Psychology,Fiction,Fiction,26
+Crafts & Hobbies,Fiction,Fiction,23
+St. Albans (England),Fiction,Fiction,19
+Dwellings,Family life,Fiction,14
+Fiction,Czech fiction,Fiction,13
+Philosophy,Fiction,Fiction,13
+Health & Fitness,Fiction,Fiction,11
+African American women,Fiction,Fiction,10
+Fiction,Domestic fiction,Fiction,10
+Indic fiction (English),Fiction,Fiction,10
+Art,College stories,Fiction,9
+Drama,Fiction,Fiction,8
+Family & Relationships,Fiction,Fiction,8
+Scotland,Fiction,Fiction,6
+Medical,Fiction,Fiction,5
+Sports & Recreation,Fiction,Fiction,5
+Mysticism,Fiction,Fiction,4
+FAMILY & RELATIONSHIPS,Fiction,Fiction,3
+Astronomy,Fiction,Fiction,2
+Christmas stories,Fiction,Fiction,2
+Fiction,Political fiction,Fiction,2
+Photography,Fiction,Fiction,2
+Biography & Autobiography,Indic fiction (English),Fiction,1
+Czech Americans,Fiction,Fiction,1
+Technology & Engineering,Fiction,Fiction,1
+Juvenile Fiction,Cancer,Health & Fitness,107
+Biography & Autobiography,Health & Fitness,Health & Fitness,28
+Historical fiction,Fiction,Historical Fiction,89
+Crafts & Hobbies,Historical fiction,Historical Fiction,77
+Fiction,History,History,2998
+History,History,History,2599
+Fiction,War,History,1475
+True Crime,History,History,983
+Fiction,Epidemics,History,406
+Travel,History,History,260
+Biography & Autobiography,History,History,156
+Fiction,Slave insurrections,History,75
+Fiction,"Napoleonic Wars, 1800-1815",History,70
+Philosophy,History,History,41
+United States,History,History,26
+Political Science,History,History,24
+Poetry,History,History,11
+Last words,Prisoners of war,History,10
+History,United States,History,6
+History,Great Britain,History,5
+Fiction,Crusades,History,3
+Juvenile Fiction,Bombings,History,3
+Fiction,Great Britain,History,2
+Fiction,Horror tales,Horror,810
+Horror tales,Horror tales,Horror,788
+Juvenile Fiction,"Dracula, Count (Fictitious character)",Horror,1
+Humor,Humor,Humor,225
+Juvenile Fiction,Juvenile Fiction,Juvenile Fiction,17455
+Fiction,Juvenile Fiction,Juvenile Fiction,9776
+Juvenile Fiction,Blind,Juvenile Fiction,3568
+Juvenile Fiction,Fiction,Juvenile Fiction,2492
+Alligators,Bullying,Juvenile Fiction,577
+Juvenile Fiction,"Little, Stuart (Fictitious character)",Juvenile Fiction,304
+Juvenile Fiction,Boys,Juvenile Fiction,274
+Biography & Autobiography,Juvenile Fiction,Juvenile Fiction,245
+Fiction,Children's stories,Juvenile Fiction,218
+Young Adult Fiction,Juvenile Fiction,Juvenile Fiction,208
+Children's stories,Children's stories,Juvenile Fiction,121
+Boys,Fiction,Juvenile Fiction,88
+Blizzards,Juvenile Fiction,Juvenile Fiction,82
+Families,Juvenile Fiction,Juvenile Fiction,53
+Health & Fitness,Juvenile Fiction,Juvenile Fiction,45
+Psychology,Juvenile Fiction,Juvenile Fiction,38
+American fiction,Juvenile Fiction,Juvenile Fiction,37
+History,Juvenile Fiction,Juvenile Fiction,32
+Juvenile Fiction,Candy,Juvenile Fiction,30
+Detective and mystery stories,Juvenile Fiction,Juvenile Fiction,29
+Animals,Juvenile Fiction,Juvenile Fiction,27
+Accelerated readers,Juvenile Fiction,Juvenile Fiction,15
+Autobiographies,Juvenile Fiction,Juvenile Fiction,11
+Drama,Juvenile Fiction,Juvenile Fiction,11
+Religion,Juvenile Fiction,Juvenile Fiction,8
+Religion,Fairy tales,Juvenile Fiction,6
+Juvenile Fiction,English fiction,Juvenile Fiction,5
+Christmas stories,Juvenile Fiction,Juvenile Fiction,4
+Juvenile Fiction,Children's stories,Juvenile Fiction,4
+Travel,Juvenile Fiction,Juvenile Fiction,4
+JUVENILE FICTION,Fiction,Juvenile Fiction,2
+Juvenile Fiction,European fiction,Juvenile Fiction,2
+Political Science,Juvenile Fiction,Juvenile Fiction,1
+Drama,Juvenile Nonfiction,Juvenile Nonfiction,462
+Fiction,Juvenile Nonfiction,Juvenile Nonfiction,90
+Juvenile Nonfiction,Juvenile Nonfiction,Juvenile Nonfiction,34
+Animals,Juvenile Nonfiction,Juvenile Nonfiction,19
+Biography & Autobiography,Juvenile Nonfiction,Juvenile Nonfiction,11
+Crafts & Hobbies,Juvenile Nonfiction,Juvenile Nonfiction,9
+Juvenile Fiction,Juvenile Nonfiction,Juvenile Nonfiction,6
+Language Arts & Disciplines,Language Arts & Disciplines,Language Arts & Disciplines,400
+English language,Language Arts & Disciplines,Language Arts & Disciplines,178
+Americanisms,Language Arts & Disciplines,Language Arts & Disciplines,86
+Law,Law,Law,170
+Literary Collections,Literary Collections,Literary Collections,59
+Fiction,Literary Collections,Literary Collections,27
+Literary Collections,American essays,Literary Collections,22
+Games,Literary Collections,Literary Collections,15
+Biography & Autobiography,Literary Collections,Literary Collections,1
+Political Science,Literary Collections,Literary Collections,1
+FICTION,Literary Criticism,Literary Criticism,1936
+Fiction,Literary Criticism,Literary Criticism,1314
+Poetry,Literary Criticism,Literary Criticism,524
+Young Adult Fiction,"Authors, English",Literary Criticism,171
+Literary Criticism,Literary Criticism,Literary Criticism,87
+Drama,Literary Criticism,Literary Criticism,56
+Biography & Autobiography,Literary Criticism,Literary Criticism,41
+Fiction,"Poets, Chilean",Literary Criticism,35
+Psychology,Literary Criticism,Literary Criticism,29
+Art,Literary Criticism,Literary Criticism,16
+African Americans,Literary Criticism,Literary Criticism,9
+Medical,Medical,Medical,3
+Music,Music,Music,41
+Fiction,Bail bond agents,Mystery & Thriller,457
+Fiction,"Bond, James (Fictitious character)",Mystery & Thriller,321
+Fiction,Continental Op (Fictitious character),Mystery & Thriller,263
+Fiction,Detective and mystery stories,Mystery & Thriller,236
+"Marple, Jane (Fictitious character)",Fiction,Mystery & Thriller,151
+Americans,Detective and mystery stories,Mystery & Thriller,92
+Fiction,"Holt, Max (Fictitious character)",Mystery & Thriller,70
+Detective and mystery stories,Detective and mystery stories,Mystery & Thriller,56
+Fiction,"Poirot, Hercule (Fictitious character)",Mystery & Thriller,53
+Juvenile Fiction,Detective and mystery stories,Mystery & Thriller,50
+Fiction,"Beresford, Tommy (Fictitious character)",Mystery & Thriller,35
+Detective and mystery stories,Fiction,Mystery & Thriller,29
+Fiction,"Ryan, Jack (Fictitious character)",Mystery & Thriller,5
+Forensic psychology,Fiction,Mystery & Thriller,1
+Nature,Nature,Nature,485
+Travel,Nature,Nature,41
+Fiction,Pigeons,Nature,30
+History,Nature,Nature,13
+Science,Performing Arts,Performing Arts,4042
+France,Feature films [DVD],Performing Arts,261
+Fiction,Performing Arts,Performing Arts,153
+Performing Arts,Performing Arts,Performing Arts,58
+Juvenile Fiction,Motion picture plays,Performing Arts,3
+Pets,Pets,Pets,237
+Philosophy,Essentialism (Philosophy),Philosophy,2133
+Philosophy,Philosophy,Philosophy,278
+Juvenile Fiction,Death,Philosophy,213
+Medical,Philosophy,Philosophy,195
+Electronic books,Philosophy,Philosophy,27
+Literary Collections,Philosophy,Philosophy,24
+Fiction,Philosophy,Philosophy,22
+Political Science,Philosophy,Philosophy,12
+History,Photography,Photography,16
+Poetry,Poetry,Poetry,1550
+Fiction,Beowulf,Poetry,320
+Fiction,Poetry,Poetry,208
+Country life,Poetry,Poetry,76
+Poetry,Latin poetry,Poetry,21
+Poetry,Epic literature,Poetry,11
+Poetry,English poetry,Poetry,3
+Fiction,Political Science,Political Science,54
+Political Science,Political Science,Political Science,47
+Fiction,Political leadership,Political Science,27
+History,Democracy,Political Science,1
+Fiction,Dangerously mentally ill,Psychology,2797
+Existential psychotherapy,Psychology,Psychology,2607
+Philosophy,Psychology,Psychology,2133
+Fiction,Alienation (Social psychology),Psychology,1793
+Fiction,Mentally ill,Psychology,1638
+Alienation (Social psychology),Alienation (Social psychology),Psychology,536
+Fiction,Dreams,Psychology,464
+"Body, Mind & Spirit",Psychology,Psychology,246
+Science,Psychology,Psychology,210
+Psychology,Psychology,Psychology,137
+Psychology,Handicapped youth,Psychology,38
+Health & Fitness,Friendship in adolescence,Psychology,29
+Self-Help,Psychology,Psychology,17
+Dutch fiction,Mental illness,Psychology,2
+Religion,Religion,Religion,12991
+True Crime,Mormon fundamentalism,Religion,983
+Religion,Christian life,Religion,514
+Biography & Autobiography,Religion,Religion,216
+Fiction,Bible,Religion,208
+Fiction,Religion,Religion,67
+Juvenile Fiction,Religion,Religion,24
+Fiction,Clergy,Religion,15
+Business & Economics,Religion,Religion,14
+Fiction,Cults,Religion,5
+Family & Relationships,Religion,Religion,2
+Young Adult Fiction,Religion,Religion,2
+Fiction,Courtship,Romance,20371
+Fiction,Chick lit,Romance,7
+Science,Science,Science,563
+Fiction,Science,Science,326
+Literary Criticism,Science,Science,18
+Fiction,Zero (The number),Science,14
+Fiction,Human-animal relationships,Science,3
+Science,Physics,Science,3
+Science,"Dent, Arthur (Fictitious character)",Science Fiction,4042
+Fiction,Science fiction,Science Fiction,3174
+Robots,Fiction,Science Fiction,568
+Science fiction.,Fiction,Science Fiction,37
+Humor,Self-Help,Self-Help,107
+Psychology,Self-Help,Self-Help,104
+Fiction,Anger,Self-Help,50
+Self-Help,Self-Help,Self-Help,17
+Alcoholics,Self-Help,Self-Help,7
+Social Science,Social Science,Social Science,222
+Juvenile Fiction,Social Science,Social Science,221
+American poetry,Social action,Social Science,44
+History,Social Science,Social Science,16
+Fiction,Boats and boating,Sports & Recreation,344
+Travel,Sports & Recreation,Sports & Recreation,3
+Pets,Sports & Recreation,Sports & Recreation,1
+Technology & Engineering,Transportation,Technology & Engineering,2
+Transportation,Air pilots,Transportation,27
+Fiction,London (England),Travel,3797
+Fiction,Latin America,Travel,1814
+Juvenile Fiction,China,Travel,602
+Travel,Travel,Travel,369
+Travel,Cities and towns,Travel,364
+Fiction,Travel,Travel,249
+Biography & Autobiography,Provence (France),Travel,201
+Arctic regions,Arctic regions,Travel,179
+Fiction,New York (State),Travel,156
+Fiction,Dublin (Ireland),Travel,136
+Fiction,England,Travel,89
+Biography & Autobiography,Travel,Travel,52
+Fiction,Lisbon (Portugal),Travel,39
+Austria,Europe,Travel,17
+Juvenile Nonfiction,Travel,Travel,4
+Travel,India,Travel,3
+Fiction,Boston (Mass.),Travel,1
+True Crime,True Crime,True Crime,814
+American literature,Crime investigations,True Crime,200
+Young Adult Fiction,Fiction,Young Adult Fiction,1119
+Young Adult Fiction,Young Adult Fiction,Young Adult Fiction,82
+History,Young Adult Fiction,Young Adult Fiction,1

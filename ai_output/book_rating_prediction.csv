@@ -1,0 +1,3 @@
+model,MAE (stars),Spearman
+Ridge: mean predicted stars (shrunk),0.17645402625450965,0.8834549314638177
+Baseline: global mean,0.32128461339841824,0.0

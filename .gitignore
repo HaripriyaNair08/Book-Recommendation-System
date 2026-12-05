@@ -179,3 +179,15 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+
+# Large original datasets
+books_final_boss.parquet
+books_reviews_merged.csv
+
+# Large generated datasets
+/output/book_reviews.csv
+/output/book_reviews.parquet
+/output/books_catalog_with_reviews.csv
+/output/books_catalog_with_reviews.parquet
+/output/books_clean.parquet

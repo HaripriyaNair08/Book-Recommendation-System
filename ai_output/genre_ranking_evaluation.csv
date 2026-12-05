@@ -1,0 +1,11 @@
+truth,method,precision@5 (macro),within-genre Spearman,genres
+Mean star of reviews,Text rating model (Ridge),0.7272727272727272,0.8575245947955863,11
+Mean star of reviews,Text sentiment model (LogReg),0.7272727272727272,0.8390995733165376,11
+Mean star of reviews,Combined (Ridge + LogReg),0.7454545454545454,0.8547858783212493,11
+Mean star of reviews,Popularity baseline,0.3272727272727273,0.022529954339432334,11
+Mean star of reviews,Random baseline,0.28418181818181815,0.0,11
+Catalogue Average_Rating,Text rating model (Ridge),0.5818181818181818,0.4902540564984289,11
+Catalogue Average_Rating,Text sentiment model (LogReg),0.5454545454545454,0.4241295129956932,11
+Catalogue Average_Rating,Combined (Ridge + LogReg),0.5818181818181819,0.45979329714679484,11
+Catalogue Average_Rating,Popularity baseline,0.36363636363636365,0.12733898625025195,11
+Catalogue Average_Rating,Random baseline,0.2901818181818182,0.0,11

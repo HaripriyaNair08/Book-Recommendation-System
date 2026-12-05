@@ -1,0 +1,271 @@
+Parent_Genre,Rank,Title,Authors,Average_Rating,Ratings_Count,Score,Book_Key
+Art,1,Mythology,Alex Ross,4.32,1960.0,4.0337040796605175,mythology|ross
+Art,2,Art and Beauty in the Middle Ages,Umberto Eco,3.98,947.0,3.942147953859563,art and beauty in the middle ages|eco
+Art,3,Exit to Eden,Anne Rampling;Anne Rice,3.57,12404.0,3.6857196127519853,exit to eden|rampling
+Biography & Autobiography,1,All Creatures Great and Small,James Herriot,4.32,65381.0,4.289013163721047,all creatures great and small|herriot
+Biography & Autobiography,2,The Lord God Made Them All,James Herriot,4.41,12547.0,4.2612338268020205,the lord god made them all|herriot
+Biography & Autobiography,3,My Life in France,Julia Child;Alex Prud'homme,4.17,67593.0,4.151683937122652,my life in france|child
+Biography & Autobiography,4,Black Like Me,John Howard Griffin,4.13,52092.0,4.110742870975297,black like me|griffin
+Biography & Autobiography,5,Henry VIII,Alison Weir,4.17,10137.0,4.085390552258911,henry viii|weir
+Biography & Autobiography,6,The Color of Water,James McBride,4.08,89841.0,4.071349947088243,the color of water|mcbride
+Biography & Autobiography,7,Man's Search for Meaning,Viktor Emil Frankl,4.36,2624.0,4.068992487236451,mans search for meaning|frankl
+Biography & Autobiography,8,Travels with Charley,John Steinbeck,4.08,52914.0,4.065903862188778,travels with charley|steinbeck
+Biography & Autobiography,9,John Adams,David McCullough,4.06,264047.0,4.057360817685451,john adams|mccullough
+Biography & Autobiography,10,A River Runs Through It,Norman Maclean,4.17,5885.0,4.054436586486342,a river runs through it|maclean
+"Body, Mind & Spirit",1,Shamanism,Mircea Eliade,4.22,1933.0,4.007495539056485,shamanism|eliade
+"Body, Mind & Spirit",2,Beauty,John O'Donohue,4.45,622.0,3.986183253574058,beauty|o'donohue
+"Body, Mind & Spirit",3,Mysteries,Colin Wilson,4.08,348.0,3.944140694576998,mysteries|wilson
+"Body, Mind & Spirit",4,The Gift,Echo L. Bodine,4.12,232.0,3.9430552120445714,the gift|bodine
+"Body, Mind & Spirit",5,I Ching,John Blofeld,4.19,42.0,3.9377467873445107,i ching|blofeld
+"Body, Mind & Spirit",6,The Everyday I Ching,Sarah Dening,4.19,23.0,3.936914759874117,the everyday i ching|dening
+Business & Economics,1,Think and Grow Rich,Napoleon Hill;Arthur R. Pell,4.18,88437.0,4.165128673851693,think and grow rich|hill
+Business & Economics,2,Naked Economics: Undressing the Dismal Science,Charles Wheelan,4.03,5703.0,3.982808624067241,naked economics undressing the dismal science|wheelan
+Business & Economics,3,More Than You Know,Michael J. Mauboussin,4.08,1238.0,3.9614751530777967,more than you know|mauboussin
+Business & Economics,4,Hard Drive,James Wallace;Jim Erickson,4.08,1138.0,3.959751255603872,hard drive|wallace
+Business & Economics,5,The Road to Serfdom,Friedrich August Hayek,4.18,235.0,3.945504953248085,the road to serfdom|hayek
+Business & Economics,6,Pop Internationalism,Paul R. Krugman,3.67,307.0,3.922394908142887,pop internationalism|krugman
+Business & Economics,7,Execution,Larry Bossidy;Ram Charan;Charles Burck,3.86,21120.0,3.8762141451808017,execution|bossidy
+Comics & Graphic Novels,1,The Complete Calvin and Hobbes,Bill Watterson,4.82,31249.0,4.682856773916328,the complete calvin and hobbes|watterson
+Comics & Graphic Novels,2,Dream Country,Neil Gaiman;Kelley Jones;Charles Vess,4.24,80439.0,4.219753827994427,dream country|gaiman
+Comics & Graphic Novels,3,Kingdom Come,Mark Waid;Alex Ross;Todd Klein,4.25,45332.0,4.214712406701055,kingdom come|waid
+Comics & Graphic Novels,4,The Best Defense,Robert Kirkman;Charlie Adlard;Cliff Rathburn,4.29,20937.0,4.21383662923173,the best defense|kirkman
+Comics & Graphic Novels,5,Death,Neil Gaiman,4.18,37678.0,4.147741902246181,death|gaiman
+Comics & Graphic Novels,6,Eden,Hiroki Endo,4.2,405.0,3.9533136530963247,eden|endo
+Comics & Graphic Novels,7,Things,Georges Perec;David Bellos,3.98,1023.0,3.942573484228576,things|perec
+Comics & Graphic Novels,8,Hell House,Ian Edginton;Simon Fraser,4.5,8.0,3.9366856585753585,hell house|edginton
+Comics & Graphic Novels,9,Dominion,Masamune Shirow;Dana Lewis;Frederik L. Schodt;Toren Smith;Tom Orzechowski,3.73,289.0,3.9260261155547034,dominion|shirow
+Comics & Graphic Novels,10,Homecoming,Richard K. Morgan;Bill Sienkiewicz;Goran Parlov,3.81,578.0,3.9243775188869847,homecoming|morgan
+Computers & Technology,1,Behind Closed Doors,Johanna Rothman;Esther Derby,3.96,776.0,3.938771422418225,behind closed doors|rothman
+Computers & Technology,2,MySQL Cookbook,Paul DuBois,3.99,125.0,3.937053729322268,mysql cookbook|dubois
+Computers & Technology,3,Complete Guide to OneNote,Scott Zimmerman,4.25,4.0,3.936119027202227,complete guide to onenote|zimmerman
+Computers & Technology,4,CSS Cookbook,Christopher Schmitt,3.88,161.0,3.9343743697916156,css cookbook|schmitt
+Computers & Technology,5,The Great Gatsby,Francis Scott Fitzgerald,3.91,9677.0,3.9196403222168144,the great gatsby|fitzgerald
+Computers & Technology,6,In the Beginning...was the Command Line,Neal Stephenson,3.79,6618.0,3.857750763453944,in the beginningwas the command line|stephenson
+Cooking,1,Jamie's Dinners,Jamie Oliver,4.07,4248.0,3.9929490839404393,jamies dinners|oliver
+Cooking,2,La Cucina Di Lidia,Lidia Bastianich;Jay Jacobs,4.1,45.0,3.937177259058326,la cucina di lidia|bastianich
+Cooking,3,Eat This Book,Tyler Florence,3.92,270.0,3.9351855682622876,eat this book|florence
+Crafts & Hobbies,1,Happy Endings,Mimi Dietrich,4.22,23.0,3.937034543222496,happy endings|dietrich
+Drama,1,The Truth,Terry Pratchett,4.28,41665.0,4.238351513484104,the truth|pratchett
+Drama,2,Shakespeare's Sonnets,William Shakespeare,4.25,67122.0,4.225265837802382,shakespeares sonnets|shakespeare
+Drama,3,The Oresteia,Aeschylus,4.01,27759.0,3.9973078833181734,the oresteia|aeschylus
+Drama,4,Henry IV,William Shakespeare,4.04,4498.0,3.9816473985168006,henry iv|shakespeare
+Drama,5,Henry VIII,William Shakespeare,4.04,4498.0,3.9816473985168006,henry viii|shakespeare
+Drama,6,A Streetcar Named Desire,Tennessee Williams,3.98,229601.0,3.978924874915351,a streetcar named desire|williams
+Drama,7,Shakespeare's Sonnets,Helen Hunt;William Shakespeare,4.25,670.0,3.968744542681722,shakespeares sonnets|hunt
+Drama,8,Oresteia,Esquilo;Aeschylus,4.01,688.0,3.9438344356427404,oresteia|esquilo
+Drama,9,CliffsComplete Hamlet,William Shakespeare,4.04,98.0,3.937648453024448,cliffscomplete hamlet|shakespeare
+Drama,10,The Real Thing,Tom Stoppard,3.94,3469.0,3.937445014639692,the real thing|stoppard
+Education,1,Me Talk Pretty One Day,David Sedaris,3.98,546269.0,3.9795416389787848,me talk pretty one day|sedaris
+Education,2,The Chosen,Jerome Karabel,4.06,193.0,3.9399389219578556,the chosen|karabel
+Education,3,Merde!,Genevieve,3.95,149.0,3.936257098188853,merde|genevieve
+Family & Relationships,1,Still Here,Ram Dass,4.12,786.0,3.958082255078466,still here|dass
+Family & Relationships,2,On the Banks of Plum Creek,Laura Ingalls Wilder,4.2,187.0,3.944236341701922,on the banks of plum creek|wilder
+Family & Relationships,3,On Death and Dying,Elisabeth Kübler-Ross,4.16,140.0,3.9412382656921197,on death and dying|kübler-ross
+Family & Relationships,4,Where Rainbows End,Cecelia Ahern,3.94,642.0,3.9363127853370012,where rainbows end|ahern
+Family & Relationships,5,Smart Love,Martha Heineman Pieper;William Joseph Pieper,3.86,98.0,3.934625524005015,smart love|pieper
+Family & Relationships,6,The View from Castle Rock,Alice Munro,3.69,53.0,3.933649451295051,the view from castle rock|munro
+Family & Relationships,7,Time & Again,Nora Roberts,3.76,7434.0,3.8366212993895,time again|roberts
+Fantasy,1,Dark Lord of Derkholm,Diana Wynne Jones,4.12,12369.0,4.0616640404928015,dark lord of derkholm|jones
+Fantasy,2,Soul Music,Terry Pratchett,4.04,49067.0,4.029101929457833,soul music|pratchett
+Fantasy,3,The Last Hero,Terry Pratchett,4.17,790.0,3.9642328925420327,the last hero|pratchett
+Fantasy,4,Moving Pictures,Terry Pratchett,3.94,49516.0,3.939574284709699,moving pictures|pratchett
+Fantasy,5,The Elfstones of Shannara,Terry Brooks,3.97,313.0,3.937664250756787,the elfstones of shannara|brooks
+Fantasy,6,The Silmarillion,John Ronald Reuel Tolkien,3.91,253.0,3.9348063205760657,the silmarillion|tolkien
+Fiction,1,Complete Stories and Poems of Edgar Allan Poe,Edgar Allan Poe,4.38,174162.0,4.365836649720783,complete stories and poems of edgar allan poe|poe
+Fiction,2,East of Eden,John Steinbeck,4.37,358668.0,4.363165292783199,east of eden|steinbeck
+Fiction,3,The Fellowship of the Ring,J. R. R. Tolkien,4.35,2009749.0,4.34882119957881,the fellowship of the ring|tolkien
+Fiction,4,Three complete novels,Stephen King,4.53,12320.0,4.341235935559874,three complete novels|king
+Fiction,5,A Fine Balance,Rohinton Mistry,4.36,108208.0,4.338645647676685,a fine balance|mistry
+Fiction,6,Reunion,Karen Kingsbury;Gary Smalley,4.5,12171.0,4.319276640167679,reunion|kingsbury
+Fiction,7,Redemption,Gary Smalley;Karen Kingsbury,4.37,24407.0,4.2873775488242885,redemption|smalley
+Fiction,8,Half of a Yellow Sun,Chimamanda Ngozi Adichie,4.31,63910.0,4.279182478926405,half of a yellow sun|adichie
+Fiction,9,Animal Farm and 1984,George Orwell,4.28,140015.0,4.266454849338871,animal farm and 1984|orwell
+Fiction,10,The Princess Bride,William Goldman,4.26,673146.0,4.257260957894653,the princess bride|goldman
+Health & Fitness,1,Inconceivable,Julia Indichova,3.82,163.0,3.932698424306634,inconceivable|indichova
+Health & Fitness,2,Every Second Counts,Lance Armstrong;Sally Jenkins,3.52,270.0,3.9172077409160146,every second counts|armstrong
+Historical Fiction,1,Cross Stitch,Diana Gabaldon,4.22,2319.0,4.017677099297312,cross stitch|gabaldon
+Historical Fiction,2,Small Island,Andrea Levy,3.93,20087.0,3.9313108448900596,small island|levy
+History,1,Band of Brothers,Stephen E. Ambrose,4.43,77632.0,4.39599653809166,band of brothers|ambrose
+History,2,The Civil War,Shelby Foote,4.53,6406.0,4.249305283757338,the civil war|foote
+History,3,The Guns of August,Barbara Wertheim Tuchman,4.18,40624.0,4.149791718601657,the guns of august|tuchman
+History,4,In the Heart of the Sea,Nathaniel Philbrick,4.16,68051.0,4.142575171473822,in the heart of the sea|philbrick
+History,5,Homage to Catalonia,George Orwell,4.15,27619.0,4.1131741969390845,homage to catalonia|orwell
+History,6,The Coming Fury,Bruce Catton;Everette Beach Long,4.29,2055.0,4.029282863145997,the coming fury|catton
+History,7,Never Call Retreat,Bruce Catton;Everette Beach Long,4.33,1485.0,4.016931183924854,never call retreat|catton
+History,8,Democracy in America,Alexis Tocqueville;Gerald Bevan;Isaac Kramnick,4.02,18286.0,3.999914823995723,democracy in america|tocqueville
+History,9,The Radicalism of the American Revolution,Gordon S. Wood,4.05,4064.0,3.9832099274367803,the radicalism of the american revolution|wood
+History,10,Hiroshima,John Hersey,3.96,49487.0,3.957496211507574,hiroshima|hersey
+Horror,1,I Am Legend,Richard Matheson,4.06,55137.0,4.048303618315397,i am legend|matheson
+Horror,2,Blood Canticle,Anne Rice,3.72,18646.0,3.770801191908383,blood canticle|rice
+Humor,1,The Calvin and Hobbes Tenth Anniversary Book,Bill Watterson,4.63,48868.0,4.5570707985433465,the calvin and hobbes tenth anniversary book|watterson
+Humor,2,Naked Pictures of Famous People,Jon Stewart,3.59,8623.0,3.728197249573749,naked pictures of famous people|stewart
+Juvenile Fiction,1,Howl's Moving Castle,Diana Wynne Jones,4.3,148957.0,4.286496044994382,howls moving castle|jones
+Juvenile Fiction,2,Anne of Green Gables,Lucy Maud Montgomery,4.24,583568.0,4.2370393242328666,anne of green gables|montgomery
+Juvenile Fiction,3,A Child's Garden of Verses,Robert Louis Stevenson,4.3,21780.0,4.224084898383527,a childs garden of verses|stevenson
+Juvenile Fiction,4,The High King,Lloyd Alexander,4.24,47268.0,4.2070836892614505,the high king|alexander
+Juvenile Fiction,5,The Missing Piece Meets the Big O,Shel Silverstein,4.33,10010.0,4.186413870402661,the missing piece meets the big o|silverstein
+Juvenile Fiction,6,Harry Potter and the Chamber of Secrets,J. K. Rowling;Mary GrandPre,4.41,6267.0,4.183408065607516,harry potter and the chamber of secrets|rowling
+Juvenile Fiction,7,Little Town on the Prairie,Laura Ingalls Wilder,4.18,70683.0,4.161673764894961,little town on the prairie|wilder
+Juvenile Fiction,8,The Secret Garden,Frances Hodgson Burnett,4.13,725384.0,4.1284768217464,the secret garden|burnett
+Juvenile Fiction,9,The Long Winter,Laura Ingalls Wilder,4.14,66192.0,4.12372011698664,the long winter|wilder
+Juvenile Fiction,10,The Giver,Lois Lowry,4.12,1464909.0,4.119281775539504,the giver|lowry
+Juvenile Nonfiction,1,Snow,Roy McKié;Philip D. Eastman,4.15,4264.0,4.027179573137647,snow|mckié
+Juvenile Nonfiction,2,The Tale of Jemima Puddle-Duck,Beatrix Potter,4.06,9246.0,4.012480063455481,the tale of jemima puddleduck|potter
+Juvenile Nonfiction,3,Hamlet,William Shakespeare,4.01,577429.0,4.009270979574232,hamlet|shakespeare
+Juvenile Nonfiction,4,Pioneer Girl,William Anderson,4.15,414.0,3.950309487722935,pioneer girl|anderson
+Juvenile Nonfiction,5,How to Draw the Legend of Zelda,Michael Teitelbaum;Ron Zalme,4.19,60.0,3.9385299932347024,how to draw the legend of zelda|teitelbaum
+Juvenile Nonfiction,6,The Fourth of July Story,Alice Dalgliesh,4.0,242.0,3.938494461447447,the fourth of july story|dalgliesh
+Juvenile Nonfiction,7,Anne Frank,Johanna Hurwitz,3.99,143.0,3.937215798717581,anne frank|hurwitz
+Juvenile Nonfiction,8,Joseph Cornell,Joseph Cornell;Alison Baverstock,4.06,31.0,3.936567121347144,joseph cornell|cornell
+Juvenile Nonfiction,9,Flowers,David Burnie,4.0,8.0,3.9359894494341323,flowers|burnie
+Juvenile Nonfiction,10,Star Bright,Cathy Hapka,3.67,3.0,3.935761233150802,star bright|hapka
+Language Arts & Disciplines,1,On Becoming a Novelist,John Gardner,4.11,2241.0,3.9848019380801745,on becoming a novelist|gardner
+Language Arts & Disciplines,2,The Mother Tongue,Bill Bryson,3.94,26672.0,3.9392742162082253,the mother tongue|bryson
+Language Arts & Disciplines,3,Made in America,Bill Bryson,3.9,10432.0,3.9127384926329274,made in america|bryson
+Language Arts & Disciplines,4,Spook: Science Tackles the Afterlife,Mary Roach,3.58,29027.0,3.638736574851827,spook science tackles the afterlife|roach
+Law,1,One L,Scott Turow,3.66,5872.0,3.796350697088468,one l|turow
+Literary Collections,1,The Portable Dorothy Parker,Dorothy Parker,4.34,9391.0,4.186746369925363,the portable dorothy parker|parker
+Literary Collections,2,Borderlands,Gloria Anzaldúa,4.28,421.0,3.9594235162995037,borderlands|anzaldúa
+Literary Collections,3,Strong Opinions,Vladimir Vladimirovich Nabokov,3.99,745.0,3.942117700663159,strong opinions|nabokov
+Literary Collections,4,Collected Prose,Paul Auster,4.04,272.0,3.940612004988662,collected prose|auster
+Literary Collections,5,The White Album,Joan Didion,4.17,91.0,3.9395552437682495,the white album|didion
+Literary Collections,6,Uncommon Carriers,John McPhee,3.95,1561.0,3.9389158970156286,uncommon carriers|mcphee
+Literary Collections,7,Selected Writings,Saint Thomas (Aquinas);Ralph McInerny;Ralph M. McInerny,3.9,594.0,3.932532107081983,selected writings|(aquinas)
+Literary Collections,8,Waterfront,Phillip Lopate,3.74,242.0,3.9279716665181894,waterfront|lopate
+Literary Criticism,1,The Complete Poems,William Blake,4.29,7584.0,4.137492589576086,the complete poems|blake
+Literary Criticism,2,Boy,Roald Dahl,4.1,42784.0,4.080596062413262,boy|dahl
+Literary Criticism,3,Holy the Firm,Annie Dillard,4.22,3562.0,4.044720496244796,holy the firm|dillard
+Literary Criticism,4,The Outlandish Companion,Diana Gabaldon,4.07,11191.0,4.0245506830402675,the outlandish companion|gabaldon
+Literary Criticism,5,Memoirs,Pablo Neruda,4.21,1205.0,3.983476000054572,memoirs|neruda
+Literary Criticism,6,Metamorphoses,Publius Naso,4.04,4498.0,3.9816473985168006,metamorphoses|naso
+Literary Criticism,7,Metamorphoses,Ovid,4.04,4498.0,3.9816473985168006,metamorphoses|ovid
+Literary Criticism,8,The Norton Anthology of Theory and Criticism,Vincent B. Leitch,4.13,1438.0,3.974799144685852,the norton anthology of theory and criticism|leitch
+Literary Criticism,9,Graphic Storytelling,Will Eisner,4.09,1730.0,3.97160106366056,graphic storytelling|eisner
+Literary Criticism,10,The Art of Shakespeare's Sonnets,Helen Vendler,4.3,575.0,3.96906624782632,the art of shakespeares sonnets|vendler
+Medical,1,Phantoms in the Brain,V. S. Ramachandran,4.25,14549.0,4.161166287896268,phantoms in the brain|ramachandran
+Medical,2,Awakenings,Oliver W. Sacks,4.09,8601.0,4.028338153683734,awakenings|sacks
+Music,1,The Beatles Illustrated Lyrics,Alan Aldridge;Beatles,4.25,1348.0,3.995657800939801,the beatles illustrated lyrics|aldridge
+Music,2,Dissecting Marilyn Manson,Gavin Baddeley,3.86,504.0,3.9297711703750546,dissecting marilyn manson|baddeley
+Mystery & Thriller,1,The Bone Collector,Jeffery Deaver,4.19,132188.0,4.1794299946404285,the bone collector|deaver
+Mystery & Thriller,2,Patriot Games,Tom Clancy,4.13,164306.0,4.1234509177232335,patriot games|clancy
+Mystery & Thriller,3,Red Harvest,Dashiell Hammett,3.98,17297.0,3.9690156367337055,red harvest|hammett
+Mystery & Thriller,4,A Kiss Before Dying,Ira Levin,3.94,6184.0,3.938026891370046,a kiss before dying|levin
+Mystery & Thriller,5,Maisie Dobbs,Jacqueline Winspear,3.92,157.0,3.935476686817804,maisie dobbs|winspear
+Mystery & Thriller,6,Moonraker,Ian Fleming,3.73,40.0,3.9344746395920076,moonraker|fleming
+Mystery & Thriller,7,Casino Royale,Ian Fleming,3.73,54.0,3.9339803472008263,casino royale|fleming
+Mystery & Thriller,8,The Dain Curse,Dashiell Hammett,3.83,5395.0,3.8845786876844945,the dain curse|hammett
+Mystery & Thriller,9,Appointment with Death,Agatha Christie,3.86,24859.0,3.874232713089738,appointment with death|christie
+Mystery & Thriller,10,The Body in the Library,Agatha Christie,3.85,43669.0,3.8599753024462187,the body in the library|christie
+Nature,1,Coming Into the Country,John McPhee,4.22,5452.0,4.074326932881018,coming into the country|mcphee
+Nature,2,The Control of Nature,John McPhee,4.24,3365.0,4.0483206388182085,the control of nature|mcphee
+Nature,3,Dominion,Matthew Scully,4.16,1131.0,3.972802076579533,dominion|scully
+Nature,4,Silent Spring,Rachel Carson,3.97,28033.0,3.9642066360712,silent spring|carson
+Nature,5,The Pigeon,Patrick Süskind,3.68,5832.0,3.8069038828961625,the pigeon|süskind
+Performing Arts,1,The Art of Howl's Moving Castle,Hayao Miyazaki,4.51,2762.0,4.122462030587908,the art of howls moving castle|miyazaki
+Performing Arts,2,Directing the Documentary,Michael Rabiger,4.23,173.0,3.9445086259439064,directing the documentary|rabiger
+Performing Arts,3,Steppenwolf,Victor Skrebneski;Richard Christiansen,4.14,7.0,3.9361489072451197,steppenwolf|skrebneski
+Performing Arts,4,A Very Long Engagement,Sébastien Japrisot,3.91,79.0,3.9355484118662516,a very long engagement|japrisot
+Performing Arts,5,The Hitchhiker's Guide to the Galaxy,Robbie Stamp;Paul Simpson,3.9,147.0,3.935003361902465,the hitchhikers guide to the galaxy|stamp
+Performing Arts,6,Twister,Michael Crichton;Anne-Marie Martin,3.63,17.0,3.934996486650018,twister|crichton
+Performing Arts,7,Hype and Glory,William Goldman,3.69,123.0,3.9307391616235865,hype and glory|goldman
+Pets,1,Winterdance,Gary Paulsen,4.25,5128.0,4.084141751134689,winterdance|paulsen
+Pets,2,The Complete Herbal Handbook for the Dog and Cat,Juliette de Baïracli Levy,4.29,100.0,3.941966249148399,the complete herbal handbook for the dog and cat|levy
+Philosophy,1,A Ring of Endless Light,Madeleine L'Engle,4.15,16513.0,4.094793072608981,a ring of endless light|l'engle
+Philosophy,2,The Poetics of Space,Gaston Bachelard,4.19,6625.0,4.0720720719907835,the poetics of space|bachelard
+Philosophy,3,The Rebel,Albert Camus,4.14,8830.0,4.059614878617931,the rebel|camus
+Philosophy,4,Great Dialogues of Plato,Plato,4.16,1891.0,3.991452176443142,great dialogues of plato|plato
+Philosophy,5,The Art of War,Sun-Tzu;Sunzi,3.97,214954.0,3.9691134941496538,the art of war|sun-tzu
+Philosophy,6,Introduction to Phenomenology,Dermot Moran,4.25,204.0,3.946684919846983,introduction to phenomenology|moran
+Philosophy,7,Wittgenstein on Rules and Private Language,Saul A. Kripke,4.01,846.0,3.9454223931067327,wittgenstein on rules and private language|kripke
+Philosophy,8,Ethics and the Limits of Philosophy,Bernard Williams,4.05,520.0,3.94538207287034,ethics and the limits of philosophy|williams
+Philosophy,9,Philosophy of Mind,David John Chalmers,4.07,414.0,3.9449253475272075,philosophy of mind|chalmers
+Philosophy,10,The Birth of Tragedy and The Genealogy of Morals,Friedrich Wilhelm Nietzsche,4.0,819.0,3.9439072940605917,the birth of tragedy and the genealogy of morals|nietzsche
+Photography,1,Geisha,Jodi Cobb;Ian Buruma,3.89,183.0,3.9344814172655336,geisha|cobb
+Poetry,1,Selected Poems,E. E. Cummings,4.22,12139.0,4.1288186537993585,selected poems|cummings
+Poetry,2,Selected Poems,Octavio Paz;G. Aroul,4.21,359.0,3.952041169014314,selected poems|paz
+Poetry,3,Complete Poems,Edgar Allan Poe,4.32,191.0,3.948275046012223,complete poems|poe
+Poetry,4,Tales from Ovid,Ovid;Ted Hughes,4.23,174.0,3.944556920996526,tales from ovid|ovid
+Poetry,5,Dante's Inferno,Dante (Alighieri);Dante Alighieri,4.0,44.0,3.9363880345208537,dantes inferno|(alighieri)
+Poetry,6,The Lays of Beleriand,John Ronald Reuel Tolkien;Christopher Tolkien,3.96,93.0,3.93628460873677,the lays of beleriand|tolkien
+Poetry,7,Collected Poems,Chinua Achebe,3.79,200.0,3.93098558001463,collected poems|achebe
+Poetry,8,Grendel,John Gardner,3.69,221.0,3.926779635938988,grendel|gardner
+Poetry,9,Beowulf,Seamus Heaney,3.43,172.0,3.921175378681231,beowulf|heaney
+Poetry,10,The Canterbury Tales,Geoffrey Chaucer,3.49,161011.0,3.5053423228215617,the canterbury tales|chaucer
+Political Science,1,Escape from Freedom,Erich Fromm,4.24,6825.0,4.10111394182472,escape from freedom|fromm
+Political Science,2,America,Jon Stewart;Ben Karlin;David Javerbaum,4.02,79299.0,4.014325792046451,america|stewart
+Political Science,3,Them,Jon Ronson,3.95,11066.0,3.9451857232928376,them|ronson
+Political Science,4,The Crusader,Paul Kengor,4.2,132.0,3.941839674034631,the crusader|kengor
+Psychology,1,The Body,Stephen King;Robin Waterfield,4.26,27417.0,4.203914225043398,the body|king
+Psychology,2,How to Stop Worrying and Start Living,Dale Carnegie,4.11,57572.0,4.094222244765847,how to stop worrying and start living|carnegie
+Psychology,3,One Flew Over the Cuckoo's Nest,Ken Kesey,4.19,2364.0,4.010046878660338,one flew over the cuckoos nest|kesey
+Psychology,4,The Outsiders,S. E. Hinton,4.08,2559.0,3.980347353403749,the outsiders|hinton
+Psychology,5,The Feeling Good Handbook,David D. Burns,4.0,4666.0,3.964649420648909,the feeling good handbook|burns
+Psychology,6,Awakening at Midlife,Kathleen A. Brehony,3.99,62.0,3.9364785637788158,awakening at midlife|brehony
+Psychology,7,Social Psychology,Elliot Aronson;Timothy D. Wilson;Robin M. Akert,3.98,38.0,3.9361903561275176,social psychology|aronson
+Psychology,8,Crazy,Benjamin Lebert,2.92,7.0,3.9346622419711137,crazy|lebert
+Psychology,9,Naked Lunch,William S. Burroughs,3.44,478.0,3.897762619103978,naked lunch|burroughs
+Psychology,10,I Never Promised You a Rose Garden,Joanne Greenberg,3.86,23725.0,3.8747805264601274,i never promised you a rose garden|greenberg
+Religion,1,Mere Christianity,C. S. Lewis,4.32,233819.0,4.310800770853039,mere christianity|lewis
+Religion,2,The Valley of Vision,Arthur Bennett,4.53,8939.0,4.297750387205232,the valley of vision|bennett
+Religion,3,The Screwtape Letters,C. S. Lewis,4.22,116735.0,4.206690926141555,the screwtape letters|lewis
+Religion,4,In the Name of Jesus,Henri J. M. Nouwen,4.35,7501.0,4.170532978515444,in the name of jesus|nouwen
+Religion,5,The Art of Happiness,Dalai Lama XIV Bstan-ʼdzin-rgya-mtsho;Howard C. Cutler,4.16,75417.0,4.144156740519047,the art of happiness|bstan-ʼdzin-rgya-mtsho
+Religion,6,The Four Loves,Clive Staples Lewis,4.15,33684.0,4.118839863190523,the four loves|lewis
+Religion,7,"Sit, Walk, Stand",Watchman Nee,4.41,2554.0,4.081937161731295,sit walk stand|nee
+Religion,8,The Problem of Pain,Clive Staples Lewis,4.09,37569.0,4.069584259665519,the problem of pain|lewis
+Religion,9,Loving God with All Your Mind,Elizabeth George,4.43,1434.0,4.03470086493277,loving god with all your mind|george
+Religion,10,Glamorous Powers,Susan Howatch,4.2,1441.0,3.988915884149513,glamorous powers|howatch
+Romance,1,Solo,Jill Mansell,3.66,3261.0,3.8359145829012777,solo|mansell
+Science,1,The Universe in a Nutshell,Stephen W. Hawking;STEPHEN W AUTOR HAWKING,4.15,27792.0,4.113364205228214,the universe in a nutshell|hawking
+Science,2,The Anatomy Coloring Book,Wynn Kapit;Lawrence M. Elson,4.25,1620.0,4.005060725633901,the anatomy coloring book|kapit
+Science,3,Understanding Physics,Isaac Asimov,4.13,818.0,3.9601204781979535,understanding physics|asimov
+Science,4,Full House,Stephen Jay Gould,3.95,1604.0,3.938980818751037,full house|gould
+Science,5,The Origins of Life,John Maynard Smith;Eörs Szathmáry,4.11,41.0,3.937135501657702,the origins of life|smith
+Science,6,Genetics and the Origin of Species,Theodosius Dobzhansky,4.15,24.0,3.9367920614397307,genetics and the origin of species|dobzhansky
+Science,7,Evolution and the Theory of Games,John Maynard Smith,4.0,80.0,3.9367816864542347,evolution and the theory of games|smith
+Science,8,Zero,Charles Seife,3.96,116.0,3.9363777945773166,zero|seife
+Science,9,Planet of the Apes,Ian Edginton;Paco Medina;Adrian Sibar,3.32,1.0,3.9357928660913957,planet of the apes|edginton
+Science,10,How to Build a Time Machine,Paul Davies,3.82,65.0,3.9346018514371406,how to build a time machine|davies
+Science Fiction,1,"I, Robot",Isaac Asimov,4.19,225145.0,4.183685650282477,i robot|asimov
+Science Fiction,2,Use of Weapons,Iain Banks,4.19,30779.0,4.150076233768359,use of weapons|banks
+Science Fiction,3,The Gods Themselves,Isaac Asimov,4.09,41304.0,4.071205231621058,the gods themselves|asimov
+Science Fiction,4,"I, Robot",Harlan Ellison;Isaac Asimov,4.02,26.0,3.936279588919538,i robot|ellison
+Science Fiction,5,Stranger in a Strange Land,Robert A. Heinlein,3.92,563.0,3.9344793636560955,stranger in a strange land|heinlein
+Science Fiction,6,Rocket Ship Galileo,Robert Anson Heinlein,3.71,6199.0,3.8185821338744397,rocket ship galileo|heinlein
+Self-Help,1,The Art of Loving,Erich Fromm,4.03,35605.0,4.016941052836286,the art of loving|fromm
+Self-Help,2,All I Really Need to Know I Learned in Kindergarten,Robert Fulghum,4.03,16935.0,4.006187425362064,all i really need to know i learned in kindergarten|fulghum
+Self-Help,3,Alcoholics Anonymous,Anonymous,4.44,466.0,3.9737682211011487,alcoholics anonymous|anonymous
+Self-Help,4,How to Win Friends and Influence People for Teen Girls,Donna Dale Carnegie,3.9,426.0,3.9334188569261874,how to win friends and influence people for teen girls|carnegie
+Self-Help,5,Fury,Salman Rushdie,3.29,6551.0,3.591567965136133,fury|rushdie
+Social Science,1,In Watermelon Sugar,Richard Brautigan,4.02,9594.0,3.9885277132407255,in watermelon sugar|brautigan
+Social Science,2,Mythology,Edith Hamilton,3.99,34223.0,3.9822325047491733,mythology|hamilton
+Social Science,3,Geisha,Liza Crihfield Dalby,4.0,3646.0,3.9608067206746873,geisha|dalby
+Social Science,4,Sociology,Anthony Giddens;Simon Griffiths,3.96,974.0,3.9393977087908434,sociology|giddens
+Social Science,5,North of South,Shiva Naipaul,3.93,264.0,3.93564064764536,north of south|naipaul
+Social Science,6,Wanderlust,Rebecca Solnit,3.92,209.0,3.9353413464918043,wanderlust|solnit
+Social Science,7,The Feminine Mystique,Betty Friedan,3.87,10035.0,3.893971987952301,the feminine mystique|friedan
+Social Science,8,The Dead Beat,Marilyn Johnson,3.41,1106.0,3.8509065351694867,the dead beat|johnson
+Sports & Recreation,1,A Walk in the Woods,Bill Bryson,4.06,291489.0,4.057604485277145,a walk in the woods|bryson
+Sports & Recreation,2,A Year at the Races,Jane Smiley,3.89,680.0,3.9310365230122577,a year at the races|smiley
+Technology & Engineering,1,Corvette,Randy Leffingwell,4.06,15.0,3.936223799245335,corvette|leffingwell
+Transportation,1,A Gift of Wings,Richard Bach,3.79,1636.0,3.9035280579893756,a gift of wings|bach
+Travel,1,The Surgeon,Tess Gerritsen,4.1,103747.0,4.091400544577847,the surgeon|gerritsen
+Travel,2,1984,George Orwell,4.17,9298.0,4.080669206191978,1984|orwell
+Travel,3,One Hundred Years of Solitude,Gabriel García Márquez,4.06,1332.0,3.9592827938409005,one hundred years of solitude|márquez
+Travel,4,A Year in Provence,Peter Mayle,3.96,52434.0,3.957623055019801,a year in provence|mayle
+Travel,5,Spain,"DK Publishing, Inc",4.22,132.0,3.942289464473177,spain|inc
+Travel,6,Chasing the Monsoon,Alexander Frater,3.96,1065.0,3.9396733186491333,chasing the monsoon|frater
+Travel,7,Northern Lights,Philip Pullman,3.96,751.0,3.9386896280714607,northern lights|pullman
+Travel,8,Greece,Marc Dubin,4.08,52.0,3.9371944904098632,greece|dubin
+Travel,9,London,Martin Hughes;Sarah Johnstone;Tom Masters,4.02,62.0,3.9367992866122123,london|hughes
+Travel,10,Far from the Madding Crowd,Thomas Hardy,3.94,312.0,3.9361116445893582,far from the madding crowd|hardy
+True Crime,1,The Stranger Beside Me,Ann Rule,4.14,47930.0,4.118180381065207,the stranger beside me|rule
+True Crime,2,Lines and Shadows,Joseph Wambaugh,3.79,662.0,3.9208072292369387,lines and shadows|wambaugh
+True Crime,3,The Maltese Falcon,Dashiell Hammett,3.91,66425.0,3.9120592411391377,the maltese falcon|hammett
+Young Adult Fiction,1,The Hunted,L. A. Banks,4.14,2705.0,4.001295103617319,the hunted|banks
+Young Adult Fiction,2,I Capture the Castle,Dodie Smith,4.0,62290.0,3.994593851635942,i capture the castle|smith
+Young Adult Fiction,3,The Queen of Attolia,Megan Whalen Turner,4.04,4498.0,3.9816473985168006,the queen of attolia|turner
+Young Adult Fiction,4,White Lies,Jayne Ann Krentz,4.01,7437.0,3.9777298232009697,white lies|krentz
+Young Adult Fiction,5,Deep Waters,Barbara Nadel,3.98,293.0,3.938042879871794,deep waters|nadel
+Young Adult Fiction,6,Homecoming,Christie Golden,3.91,1515.0,3.930489738952466,homecoming|golden
+Young Adult Fiction,7,Twilight,Stephenie Meyer,3.59,4367341.0,3.590453814819048,twilight|meyer
